@@ -1,4 +1,4 @@
-готово: /home/runner/work/temny-arkhiv/temny-arkhiv/out/20261225_130025/reel.mp4
+готово: /home/runner/work/temny-arkhiv/temny-arkhiv/out/20261225_214909/reel.mp4
 Traceback (most recent call last):
   File "/home/runner/work/temny-arkhiv/temny-arkhiv/post_instagram.py", line 41, in <module>
     print("опубликовано, id:", publish(sys.argv[1], Path(sys.argv[2]).read_text(encoding="utf-8")))
@@ -6,4 +6,4 @@ Traceback (most recent call last):
   File "/home/runner/work/temny-arkhiv/temny-arkhiv/post_instagram.py", line 29, in publish
     if "id" not in c: raise RuntimeError(c)
                       ^^^^^^^^^^^^^^^^^^^^^
-RuntimeError: {'error': {'message': 'Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'ANQkGe6ghLxuxBUb0P6xbXH'}}
+RuntimeError: {'error': {'message': 'Error validating access token: You cannot access the app till you log in to www.instagram.com and follow the instructions given.', 'type': 'OAuthException', 'code': 190, 'error_subcode': 0, 'fbtrace_id': 'An6lFCu-o-1N4xs6mgXx2en'}}
